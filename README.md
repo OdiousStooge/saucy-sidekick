@@ -127,4 +127,4 @@ Saucy Sidekick is designed to be private by default:
 
 ## License
 
-Private project. Do what you want with it.
+Private project. Do what you want with it but be responsible.
